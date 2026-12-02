@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Promod Muthuram R | Software Developer Portfolio</title>
+<meta name="description" content="Explore the portfolio of Promod Muthuram R, an aspiring Software Developer specializing in Flutter, Python, Firebase, AI-based applications, and software development projects.">
+<meta property="og:title" content="Promod Muthuram R | Software Developer Portfolio">
+<meta property="og:description" content="Flutter, Dart, Python and Firebase projects by an aspiring Software Developer from Madurai, India.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home">Promod Muthuram R</a>
+  <nav class="links" id="links" aria-label="Main">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#training">Training</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="tools">
+   <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to light theme">☀</button>
+   <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+ <div class="wrap hero-grid">
+  <div class="rise">
+   <h1>PROMOD MUTHURAM R</h1>
+   <div class="role">Software Developer | Flutter &amp; Python Developer</div>
+   <p>Passionate Software Developer focused on building practical, user-friendly applications using Flutter, Dart, Python, and Firebase. Experienced in developing cross-platform applications, AI-powered examination systems, attendance management solutions, and electricity consumption monitoring applications.</p>
+   <p class="tagline">Turning practical problems into meaningful software solutions.</p>
+   <div class="chips" style="margin-top:1rem"><span class="chip core">Flutter</span><span class="chip core">Dart</span><span class="chip core">Python</span><span class="chip core">Firebase</span><span class="chip">Java</span><span class="chip">AI/ML</span></div>
+   <div class="row">
+    <a class="btn primary" href="#projects">View My Projects</a>
+    <a class="btn" href="#contact">Contact Me</a>
+    <a class="btn" href="https://github.com/PROMOD-MUTHURAM" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+    <a class="btn" href="https://www.linkedin.com/in/promod-muthuram/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+   </div>
+  </div>
+  <div class="code rise" role="img" aria-label="Illustrative code snippet showing a 15 metre geofence check for attendance">
+   <div class="bar"><i></i><i></i><i></i><span>attendance_geofence.dart</span></div>
+<pre><span class="c">// Illustrative sketch of the 15 m rule</span>
+<span class="k">bool</span> <span class="n">canMarkAttendance</span>(<span class="k">double</span> meters) {
+  <span class="k">const</span> allowedRadius = <span class="n">15</span>;
+  <span class="k">return</span> meters &lt;= allowedRadius;
+}</pre>
+   <div class="note">Concept visual from Project 1. Not the project’s actual source code.</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap two">
+  <div>
+   <h2>About me</h2>
+   <p>I am an aspiring Software Developer with a background in Mechanical Engineering and specialized training in Software and Data Science. I have developed practical applications using Flutter, Dart, Python, and Firebase, including mobile attendance management systems, AI-based voice recognition examination software, educational management applications, and electricity consumption monitoring solutions.</p>
+   <p>My interests include mobile application development, software engineering, artificial intelligence, machine learning, and data analytics. I enjoy understanding real-world problems and transforming them into practical software solutions.</p>
+   <p>I continuously work on improving my programming knowledge, technical skills, and application development capabilities through independent projects and hands-on learning.</p>
+  </div>
+  <aside class="card">
+   <ul class="facts">
+    <li><b>Location</b>Madurai, Tamil Nadu, India</li>
+    <li><b>Interests</b>Mobile apps, cross-platform development, AI/ML, data analytics</li>
+    <li><b>Approach</b>Start from a real problem, build it, test it, improve it</li>
+    <li><b>Profiles</b><a href="https://github.com/PROMOD-MUTHURAM" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/promod-muthuram/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+   </ul>
+  </aside>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="wrap">
+  <h2>Technical skills</h2>
+  <p class="lead">The tools I have used in projects and training, grouped by area. Flutter, Dart, Python and Firebase are where most of my project work sits.</p>
+  <div class="grid" id="skillGrid"></div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Four projects: two delivered or prototyped, two still in progress. Each card says exactly what is finished and what is not.</p>
+  <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+  <div class="pgrid" id="pgrid" aria-live="polite"></div>
+ </div>
+</section>
+
+<section id="education">
+ <div class="wrap">
+  <h2>Education</h2>
+  <ol class="tl" style="margin-top:1.8rem">
+   <li><h3>B.E. Mechanical Engineering</h3><p>Ramco Institute of Technology · 2021 · 75%</p></li>
+   <li><h3>Higher Secondary Certificate (HSC)</h3><p>SBOA Matric Higher Secondary School · 2017 · 84%</p></li>
+   <li><h3>Secondary School Leaving Certificate (SSLC)</h3><p>Mary Immaculate Matric School · 2015 · 93%</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="training">
+ <div class="wrap">
+  <h2>Additional training</h2>
+  <p class="lead">Training programs, not professional certifications.</p>
+  <div class="grid">
+   <div class="card"><h3>Master in Software and Data Science (MSDS)</h3><p style="color:var(--muted);margin:.4rem 0 0">Apollo Computer Education · 2026</p></div>
+   <div class="card"><h3>AI Tools and Soft Skills Training Workshop</h3><p style="color:var(--muted);margin:.4rem 0 0">Magic Bus · 2026</p></div>
+  </div>
+  <h2 style="margin-top:3.5rem;font-size:1.5rem">Career interests</h2>
+  <div class="chips" style="margin-top:.8rem"><span class="chip">Mobile application development</span><span class="chip">Cross-platform development</span><span class="chip">Software engineering</span><span class="chip">Artificial intelligence</span><span class="chip">Machine learning</span><span class="chip">Data analytics</span><span class="chip">Firebase applications</span></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap two">
+  <div>
+   <h2>Let’s Build Something Meaningful Together.</h2>
+   <p class="lead">I’m interested in entry-level software development opportunities where I can apply my technical knowledge, develop practical solutions, and continue growing as a software developer.</p>
+   <ul class="facts">
+    <li><b>Name</b>PROMOD MUTHURAM R</li>
+    <li><b>Location</b>Madurai, Tamil Nadu, India</li>
+    <li><b>Mobile</b><a href="tel:+916379896869">+91 6379896869</a></li>
+    <li><b>Email</b><a href="mailto:promodmuthuram29@gmail.com">promodmuthuram29@gmail.com</a></li>
+   </ul>
+   <div class="row">
+    <a class="btn primary" href="mailto:promodmuthuram29@gmail.com">Email Me</a>
+    <a class="btn" href="tel:+916379896869">Call Me</a>
+    <a class="btn" href="https://www.linkedin.com/in/promod-muthuram/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="btn" href="https://github.com/PROMOD-MUTHURAM" target="_blank" rel="noopener noreferrer">GitHub</a>
+   </div>
+  </div>
+  <form id="cform" class="card" novalidate>
+   <label>Full name<input id="fn" name="name" autocomplete="name" required><span class="err" id="e-fn"></span></label>
+   <label>Email address<input id="fe" name="email" type="email" autocomplete="email" required><span class="err" id="e-fe"></span></label>
+   <label>Subject<input id="fs" name="subject" required><span class="err" id="e-fs"></span></label>
+   <label>Message<textarea id="fm" name="message" rows="5" required></textarea><span class="err" id="e-fm"></span></label>
+   <button class="btn primary" type="submit">Send Message</button>
+   <div id="status" role="status"></div>
+   <p style="margin:0;font-size:.82rem;color:var(--muted)">This site has no mail server. Sending opens your email app with the message filled in, and nothing is delivered until you send it there.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div><strong style="color:var(--text)">PROMOD MUTHURAM R</strong><br>Software Developer | Flutter &amp; Python Developer<br>© <span id="yr"></span> · Designed and Developed by PROMOD MUTHURAM R.</div>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <div class="soc"><a href="https://github.com/PROMOD-MUTHURAM" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/promod-muthuram/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:promodmuthuram29@gmail.com">Email</a></div>
+ </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dtitle"><div class="dbody" id="dbody"></div></dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
